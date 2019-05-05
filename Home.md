@@ -1,1 +1,1 @@
-Welcome to the graceful-shutdown wiki!
+Welcome to the Graceful Shutdown wiki!
